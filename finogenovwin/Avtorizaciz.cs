@@ -20,7 +20,19 @@ namespace finogenovwin
 
         private void button1_Click(object sender, EventArgs e)
         {
-            this.cl
+            this.Hide();
+           MainForm zov=new MainForm();
+            zov.ShowDialog();
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+          this.Close();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

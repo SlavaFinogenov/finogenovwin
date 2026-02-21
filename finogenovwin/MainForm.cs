@@ -24,7 +24,12 @@ namespace finogenovwin
 
         private void button2_Click(object sender, EventArgs e)
         {
-
+            this.Hide();
+            Avtorizaciz form = new Avtorizaciz();
+            form.ShowDialog();
+            this.Close(); 
+            
+            
         }
 
         private void radioButton2_CheckedChanged(object sender, EventArgs e)
